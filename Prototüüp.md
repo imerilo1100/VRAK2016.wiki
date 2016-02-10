@@ -1,1 +1,4 @@
-Welcome to the VRAK2016 wiki!
+1. Tiitelleht sisselogimisega
+2. Infoleht (kandidaadid, jne)
+3. Valimisteleht + nt popup kinnitamiseks
+
