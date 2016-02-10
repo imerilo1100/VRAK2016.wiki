@@ -7,3 +7,5 @@ Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kelleg
 Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
 
 Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
+
+Projekti plaaniga hindate, mis funktsionaalsus võiks olla mis etapiks tehtud. Oodatav on, et teie ennustused on väga suure veaga - teil puudub ju eelnev kogemus vastavate hinnangute andmisel. Projekti lõpus saate te oma hinnangutele tagasi vaadata ning omad järeldused teha. Planeerimisel on abiks majandusteadustes planeerimisel kasutatava Pareto reegli või selle lihtsustuste järgimine. Tiheda tähtaegade kuid paindliku funktsionaalsusega projektides on otstarbekas järgida väledaid projektihaldusmetoodikaid nagu Scrum.
