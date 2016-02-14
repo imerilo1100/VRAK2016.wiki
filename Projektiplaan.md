@@ -16,7 +16,8 @@ Meie meeskond kasutab käesoleva projekti loomiseks järgmisi vahendeid:
 * Herko Pirk
 
 Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus suheldakse kord nädalas praktikumis ja Skype-i teel. Ülesannete jaotamisel lähtutakse meeskonnaliikmete võimetest ja proovitakse jaotada koormus võrdselt.
- 
+
+Lisada arvatatav ajakulu, mis meetodil on ajakulu määratud, funktsionaalsused
 **Töö etapid**
 * 1. etapp
  * Prototüüp
@@ -34,12 +35,7 @@ Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus
 
 Projekt on üleval Githubis sellel [aadressil](https://github.com/imerilo1100/VRAK2016).
 
-Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega meeskonnas? Kas keegi pühendub rohkem välimusele ja keegi teine loogikale? Või tehakse kõike võrdselt? Kes on projekti juht? Või eksperimenteerite ilma juhita? 
-
-Kuidas jaotate ülesandeid? Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem? 
-
-Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?
+See projekt on jaotatud erinevateks etappideks ja igal etapile on määratud omad ülesanded. Igaks etapiks on need meeskonnaliikmete vahel ära jaotatud ja igaüks teeb ära oma ülesande. Ülesannete jagamisel lähtume meeskonnaliikmete 
+oskustest ja mida nad ise soovivad teha. Kõikide etapide üleselt on eesmärgiks jaotada koormus võrdselt. Meeskonna juhiks määrasime ***.
 
 Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
-
-Projekti plaaniga hindate, mis funktsionaalsus võiks olla mis etapiks tehtud. Oodatav on, et teie ennustused on väga suure veaga - teil puudub ju eelnev kogemus vastavate hinnangute andmisel. Projekti lõpus saate te oma hinnangutele tagasi vaadata ning omad järeldused teha. Planeerimisel on abiks majandusteadustes planeerimisel kasutatava Pareto reegli või selle lihtsustuste järgimine. Tiheda tähtaegade kuid paindliku funktsionaalsusega projektides on otstarbekas järgida väledaid projektihaldusmetoodikaid nagu Scrum.
