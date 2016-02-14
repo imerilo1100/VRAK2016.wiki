@@ -27,6 +27,9 @@ Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus
 * 4. etapp
 * 5. etapp
 * 6. etapp
+ * Päringute arvu ja mahu piiramine
+ * Automaattestid
+ * Jõudlustestid
 * 7. etapp
 
 Projekt on üleval Githubis sellel [aadressil](https://github.com/imerilo1100/VRAK2016).
