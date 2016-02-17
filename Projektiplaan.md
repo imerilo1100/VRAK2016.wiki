@@ -120,6 +120,6 @@ Keerukad võtted
 Projekt on üleval Githubis sellel [aadressil](https://github.com/imerilo1100/VRAK2016).
 
 See projekt on jaotatud erinevateks etappideks ja igal etapile on määratud omad ülesanded. Igaks etapiks on need meeskonnaliikmete vahel ära jaotatud ja igaüks teeb ära oma ülesande. Ülesannete jagamisel lähtume meeskonnaliikmete 
-oskustest ja mida nad ise soovivad teha. Kõikide etapide üleselt on eesmärgiks jaotada koormus võrdselt. Meeskonna juhiks määrasime ***.
+oskustest ja mida nad ise soovivad teha. Kõikide etapide üleselt on eesmärgiks jaotada koormus võrdselt. Meeskonna juhiks määrasime Iris Merilo.
 
 Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
