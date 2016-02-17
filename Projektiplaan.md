@@ -21,7 +21,7 @@ Lisada arvatatav ajakulu, mis meetodil on ajakulu määratud, funktsionaalsused
 
 ## Töö etapid
 
-**1. etapp 14.02**
+**1. ETAPP 14.02**
 
 Lihtsad võtted
 
@@ -31,7 +31,7 @@ Keskmine keerukusega võtted
 
  * Prototüüp
 
-**2. etapp 06.03**
+**2. ETAPP 06.03**
 
 Lihtsad võtted
 
@@ -50,7 +50,7 @@ Keerukad võtted
  * Projektiplaan
  * Rakenduse ülesseadmine rakenduskeskkonda
 
-**3. etapp 27.03**
+**3. ETAPP 27.03**
 
 Lihtsad võtted
 
@@ -67,7 +67,7 @@ Keskmine keerukusega võtted
 Keerukad võtted
 
 
-**4. etapp 10.04**
+**4. ETAPP 10.04**
 
 Lihtsad võtted
 
@@ -85,7 +85,7 @@ Keerukad võtted
 
 * Autentimine (ID-kaart)
 
-**5. etapp 24.04**
+**5. ETAPP 24.04**
 
 Lihtsad võtted
 
@@ -93,7 +93,7 @@ Keskmine keerukusega võtted
 
 Keerukad võtted
 
-**6. etapp 08.05**
+**6. ETAPP 08.05**
 
 Lihtsad võtted
 
@@ -105,7 +105,7 @@ Keerukad võtted
  * Automaattestid
  * Jõudlustestid
 
-**7. etapp 22.05**
+**7. ETAPP 22.05**
 
 Lihtsad võtted
 
