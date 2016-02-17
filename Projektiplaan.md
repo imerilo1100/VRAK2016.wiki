@@ -20,11 +20,20 @@ Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus
 Lisada arvatatav ajakulu, mis meetodil on ajakulu määratud, funktsionaalsused
 **Töö etapid**
 * 1. etapp
+**Lihtsad võtted**
+ * Rakenduse koodirepositooriumi üles seadmine
+**Keskmine keerukusega võtted**
  * Prototüüp
 * 2. etapp
+**Lihtsad võtted**
+ * Andmete salvestamine andmebaasi
+ * Andmebaasi andmete esitamine 
+ * Agregeeritud andmete esitamine
+**Keerukad võtted**
  * Projektiplaan
  * Rakenduse ülesseadmine rakenduskeskkonda
 * 3. etapp
+ * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 * 4. etapp
 * 5. etapp
 * 6. etapp
