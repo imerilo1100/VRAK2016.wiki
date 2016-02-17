@@ -45,14 +45,62 @@ Keerukad võtted
  * Rakenduse ülesseadmine rakenduskeskkonda
 
 **3. etapp**
- * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
+Lihtsad võtted
+
+* Leheosade hilisem laadimine
+* interaktiivne ehk rakendusesisene abiinfo
+* AJAX viited
+
+Keskmine keerukusega võtted
+
+Keerukad võtted
+
+ * 
+
 **4. etapp**
+
+Lihtsad võtted
+
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 
+* CDN failide test
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
+
+Keskmine keerukusega võtted
+
+Keerukad võtted
+
 **5. etapp**
+
+Lihtsad võtted
+
+Keskmine keerukusega võtted
+
+Keerukad võtted
+
 **6. etapp**
+
+Lihtsad võtted
+
+Keskmine keerukusega võtted
+
+Keerukad võtted
+
  * Päringute arvu ja mahu piiramine
  * Automaattestid
  * Jõudlustestid
+
 **7. etapp**
+
+Lihtsad võtted
+
+Keskmine keerukusega võtted
+
+Keerukad võtted
+
+
+***
+
 
 Projekt on üleval Githubis sellel [aadressil](https://github.com/imerilo1100/VRAK2016).
 
