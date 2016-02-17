@@ -18,29 +18,41 @@ Meie meeskond kasutab käesoleva projekti loomiseks järgmisi vahendeid:
 Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus suheldakse kord nädalas praktikumis ja Skype-i teel. Ülesannete jaotamisel lähtutakse meeskonnaliikmete võimetest ja proovitakse jaotada koormus võrdselt.
 
 Lisada arvatatav ajakulu, mis meetodil on ajakulu määratud, funktsionaalsused
-**Töö etapid**
-* 1. etapp
-**Lihtsad võtted**
+
+## Töö etapid
+
+**1. etapp**
+
+Lihtsad võtted
+
  * Rakenduse koodirepositooriumi üles seadmine
-**Keskmine keerukusega võtted**
+
+Keskmine keerukusega võtted
+
  * Prototüüp
-* 2. etapp
-**Lihtsad võtted**
+
+**2. etapp**
+
+Lihtsad võtted
+
  * Andmete salvestamine andmebaasi
  * Andmebaasi andmete esitamine 
  * Agregeeritud andmete esitamine
-**Keerukad võtted**
+
+Keerukad võtted
+
  * Projektiplaan
  * Rakenduse ülesseadmine rakenduskeskkonda
-* 3. etapp
+
+**3. etapp**
  * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
-* 4. etapp
-* 5. etapp
-* 6. etapp
+**4. etapp**
+**5. etapp**
+**6. etapp**
  * Päringute arvu ja mahu piiramine
  * Automaattestid
  * Jõudlustestid
-* 7. etapp
+**7. etapp**
 
 Projekt on üleval Githubis sellel [aadressil](https://github.com/imerilo1100/VRAK2016).
 
