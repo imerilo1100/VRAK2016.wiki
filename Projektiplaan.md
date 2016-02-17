@@ -39,6 +39,12 @@ Lihtsad võtted
  * Andmebaasi andmete esitamine 
  * Agregeeritud andmete esitamine
 
+Keskmine keerukusega võtted
+
+* Andmete surumine
+* Pangalingi kasutamine
+* Autentimine
+
 Keerukad võtted
 
  * Projektiplaan
@@ -54,6 +60,10 @@ Lihtsad võtted
 
 Keskmine keerukusega võtted
 
+* AJAX kasutamine
+* Veebilehel sisu esitamine kaardil
+* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+
 Keerukad võtted
 
  * 
@@ -68,7 +78,13 @@ Lihtsad võtted
 
 Keskmine keerukusega võtted
 
+* XML-põhiste keelte kooskasutus
+* mitmekeelne kasutajaliides
+* Autoriseerimine
+
 Keerukad võtted
+
+* Autentimine (ID-kaart)
 
 **5. etapp**
 
