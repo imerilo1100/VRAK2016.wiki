@@ -17,7 +17,8 @@ Meie meeskond kasutab käesoleva projekti loomiseks järgmisi vahendeid:
 
 Projekti arendatakse jagades omavahel ära erinevad ülesanded, arenduse käigus suheldakse kord nädalas praktikumis ja Skype-i teel. Ülesannete jaotamisel lähtutakse meeskonnaliikmete võimetest ja proovitakse jaotada koormus võrdselt.
 
-Lisada arvatatav ajakulu, mis meetodil on ajakulu määratud, funktsionaalsused
+Iga etappi ajakulu jääb loodetavasti 15-20 tunni juurde. Vajadusel on võimalik lükata erinevaid etappe edasi või neid 
+ette teha.
 
 ## Töö etapid
 
