@@ -32,7 +32,7 @@ Keskmine keerukusega võtted
 
  * Prototüüp
 
-**2. [ETAPP](https://github.com/imerilo1100/VRAK2016/wiki/2.-Etapp) 06.03**
+**2. [ETAPP](https://github.com/imerilo1100/VRAK2016/releases/tag/0.1) 06.03**
 
 Lihtsad võtted
 
