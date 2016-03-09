@@ -124,5 +124,3 @@ Testkeskkond on [siin:](https://serene-sierra-53920.herokuapp.com)
 
 See projekt on jaotatud erinevateks etappideks ja igal etapile on määratud omad ülesanded. Igaks etapiks on need meeskonnaliikmete vahel ära jaotatud ja igaüks teeb ära oma ülesande. Ülesannete jagamisel lähtume meeskonnaliikmete 
 oskustest ja mida nad ise soovivad teha. Kõikide etapide üleselt on eesmärgiks jaotada koormus võrdselt. Meeskonna juhiks määrasime Iris Merilo.
-
-Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
