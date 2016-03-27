@@ -120,7 +120,7 @@ Keerukad võtted
 
 Projekt on üleval Githubis sellel [aadressil:](https://github.com/imerilo1100/VRAK2016).
 
-Testkeskkond on [siin:](https://serene-sierra-53920.herokuapp.com)
+Testkeskkond on [siin:](http://vrak2016.herokuapp.com/)
 
 See projekt on jaotatud erinevateks etappideks ja igal etapile on määratud omad ülesanded. Igaks etapiks on need meeskonnaliikmete vahel ära jaotatud ja igaüks teeb ära oma ülesande. Ülesannete jagamisel lähtume meeskonnaliikmete 
 oskustest ja mida nad ise soovivad teha. Kõikide etapide üleselt on eesmärgiks jaotada koormus võrdselt. Meeskonna juhiks määrasime Iris Merilo.
