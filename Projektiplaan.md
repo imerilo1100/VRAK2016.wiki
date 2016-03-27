@@ -51,7 +51,7 @@ Keerukad võtted
  * Projektiplaan
  * Rakenduse ülesseadmine rakenduskeskkonda
 
-**3. ETAPP 27.03**
+**3. [ETAPP](https://github.com/imerilo1100/VRAK2016/releases/tag/0.2) 27.03**
 
 Lihtsad võtted
 
