@@ -72,7 +72,7 @@ Keerukad võtted
 
 Lihtsad võtted
 
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna 
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna +
 * CDN failide test
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
 
