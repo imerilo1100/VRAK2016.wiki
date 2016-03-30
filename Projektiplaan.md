@@ -26,30 +26,30 @@ ette teha.
 
 Lihtsad võtted
 
- * Rakenduse koodirepositooriumi üles seadmine
+ * Rakenduse koodirepositooriumi üles seadmine +
 
 Keskmine keerukusega võtted
 
- * Prototüüp
+ * Prototüüp +
 
 **2. [ETAPP](https://github.com/imerilo1100/VRAK2016/releases/tag/0.1) 06.03**
 
 Lihtsad võtted
 
- * Andmete salvestamine andmebaasi
- * Andmebaasi andmete esitamine 
- * Agregeeritud andmete esitamine
+ * Andmete salvestamine andmebaasi +
+ * Andmebaasi andmete esitamine +
+ * Agregeeritud andmete esitamine +
 
 Keskmine keerukusega võtted
 
-* Andmete surumine
+* Andmete surumine 
 * Pangalingi kasutamine
-* Autentimine
+* Autentimine 
 
 Keerukad võtted
 
- * Projektiplaan
- * Rakenduse ülesseadmine rakenduskeskkonda
+ * Projektiplaan +
+ * Rakenduse ülesseadmine rakenduskeskkonda +
 
 **3. [ETAPP](https://github.com/imerilo1100/VRAK2016/releases/tag/0.2) 27.03**
 
@@ -80,7 +80,7 @@ Keskmine keerukusega võtted
 
 * XML-põhiste keelte kooskasutus
 * mitmekeelne kasutajaliides
-* Autoriseerimine
+* Autoriseerimine +
 
 Keerukad võtted
 
