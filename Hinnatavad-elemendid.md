@@ -1,5 +1,4 @@
 KASUTAMATA hinnatavad võtted:  
-    Tehnilised võtted (norm 76 punkti):  
         Lihtsad võtted (1p/võte):  
             Leheosade hilisem laadimine  
             interaktiivne ehk rakendusesisene abiinfo  
@@ -19,9 +18,6 @@ KASUTAMATA hinnatavad võtted:
             Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)  
             Automaattestid (tähtajaline, 6. etapp)  
             Jõudlustestid (tähtajaline, 6. etapp)  
-    Funktsionaalsus (kokku 5p)  
-        Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)  
-
 
 Jooksvalt ehk alates teisest etapist iga esitatud vahetulemuse puhul kontrollitavad (kokku 72 punkti):
     (X)HTML kehtivus (2p/etapp)  
