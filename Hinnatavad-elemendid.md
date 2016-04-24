@@ -1,7 +1,6 @@
 KASUTAMATA hinnatavad võtted:  
         Lihtsad võtted (1p/võte):  
             Leheosade hilisem laadimine  
-            interaktiivne ehk rakendusesisene abiinfo  
             AJAX viited (bookmarks)  
             CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili  
         Keskmise keerukusega võtted (3p/võte):  
@@ -11,8 +10,7 @@ KASUTAMATA hinnatavad võtted:
             AJAX kasutamine  
             Veebilehel sisu esitamine kaardil  
             Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  
-            XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)  
-            mitmekeelne kasutajaliides   
+            XML-põhiste keelte kooskasutus (HTML laiendamine teiste keeltega kasutades nimeruume elementide, töötlusjuhiste ja atribuutide eristamiseks)   
         Keerukamad võtted (6p/võte)  
             Autentimine (ID-kaart)  
             Päringute arvu ja mahu piiramine (st. veebirakenduse optimeerimine, sh. cache päiste kasutamine, Google PageSpeed?) (tähtajaline, 6. etapp)  
