@@ -1,7 +1,7 @@
-# Optimeerimise eelsed näitajad
+### Optimeerimise eelsed näitajad
 
-# Optimeerimisel kasutatavad lahendused
+### Optimeerimisel kasutatavad lahendused
 
-# Lahenduste kasutamise kirjeldus
+### Lahenduste kasutamise kirjeldus
 
-# Näitajad peale optimeerimist
+### Näitajad peale optimeerimist
