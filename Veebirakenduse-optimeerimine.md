@@ -4,6 +4,12 @@ Veebilehe hindamiseks kasutame Google PageSpeed tööriista, mis analüüsib vee
 
 ![](https://github.com/andrepeedosaar/php-helloworld/blob/master/image/n%C3%A4itajad_enne_1.png)
 
+Analüüsi käigus välja tulnud probleemid:
+* JavaScript failide väiksemaks tegemine
+* Laadida veebilehe header-is olevad failid cache-i, nii ei pea pöörduma serveri poole.
+* Kokkupakkimise sisselülitamine
+* HTML-i faili väiksemaks tegemine
+
 ### Optimeerimisel kasutatavad lahendused
 
 ### Lahenduste kasutamise kirjeldus
