@@ -17,3 +17,5 @@ Kasutades Google Chrome tööriistu lehe laadimisaja mõõtmiseks saime 10 korra
 ### Lahenduste kasutamise kirjeldus
 
 ### Näitajad peale optimeerimist
+
+![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_lopp.png)
