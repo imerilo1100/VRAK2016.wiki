@@ -17,7 +17,8 @@ Analüüsi käigus välja tulnud probleemid, mis mõjutavad laadimisaegu:
 
 ### Lahenduste kasutamise kirjeldus
 
-
+Optimeerimise käigus sai kustutatud ebavajalik JavaScripti teek, vahetatud välja jQuery-ui teek
+välja väiksema versiooni vastu.
 
 ### Näitajad peale optimeerimist
 
