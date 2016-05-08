@@ -17,8 +17,10 @@ Analüüsi käigus välja tulnud probleemid, mis mõjutavad laadimisaegu:
 
 ### Lahenduste kasutamise kirjeldus
 
-Optimeerimise käigus sai kustutatud ebavajalik JavaScripti teek, vahetatud välja jQuery-ui teek
-välja väiksema versiooni vastu.
+* Optimeerimise käigus sai kustutatud ebavajalik JavaScripti teek
+* Vahetatud välja jQuery-ui teek välja väiksema versiooni vastu, sest selle maht on väiksem ja laeb kiiremini.
+* Teised vead, mida PageSpeed toob välja jäid parandamata kuna nende mõju kiiruse paranemisele on marginaalne ja
+sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks.
 
 ### Näitajad peale optimeerimist
 
