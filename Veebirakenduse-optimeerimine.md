@@ -25,3 +25,5 @@ sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks.
 ### Näitajad peale optimeerimist
 
 ![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_lopp.png)
+
+Veebilehe 10 korra keskmine laadimisaeg peale muudatusi on 492,7 ms. Laadimisaeg paranes keskmiselt 77 ms.
