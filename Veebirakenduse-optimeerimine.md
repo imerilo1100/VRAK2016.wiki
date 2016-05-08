@@ -19,8 +19,10 @@ Analüüsi käigus välja tulnud probleemid, mis mõjutavad laadimisaegu:
 
 * Optimeerimise käigus sai kustutatud ebavajalik JavaScripti teek
 * Vahetatud välja tavaline jQuery-ui teek välja "min" versiooni vastu, sest selle maht on väiksem ja laeb kiiremini.
-* Teised vead, mida PageSpeed toob välja jäid parandamata kuna nende mõju kiiruse paranemisele on marginaalne ja
-sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks. 
+Tavaline teek oli 112 kb suur ja laadis 284 ms, "min" versioon 33.1 kb suur ja laadis 126 ms.
+* Väiksemaks sai ka tehtud CSS fail, mille suurus vähenes 0,3 kb ja laadimisaeg vähenes 16 ms võrra.
+* Teised vead, mida PageSpeed toob välja jäid parandamata kuna nende mõju kiiruse paranemisele on marginaalne, sest
+failide suurused muutusid samapalju nagu CSS faili puhul. Sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks. 
 
 ### Näitajad peale optimeerimist
 
