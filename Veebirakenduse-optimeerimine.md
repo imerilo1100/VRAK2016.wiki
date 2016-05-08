@@ -2,8 +2,8 @@
 
 Veebilehe hindamiseks kasutame Google PageSpeed tööriista, mis analüüsib veebilehe laadimiskiirust, kasutajasõbralikkust ja annab soovitusi kuidas ja milliseid vigu parandada.
 
-![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_algus.png)
-![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/laadimis_info.png)
+![](https://github.com/imerilo1100/VRAK2016/blob/master/images/opt_algus.png)
+![](https://github.com/imerilo1100/VRAK2016/blob/master/images/laadimis_info.png)
 
 Kasutades Google Chrome tööriistu lehe laadimisaja mõõtmiseks saime 10 korra keskmiseks 569,7 ms.
 
@@ -24,6 +24,7 @@ sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks.
 
 ### Näitajad peale optimeerimist
 
-![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_lopp.png)
+![](https://github.com/imerilo1100/VRAK2016/blob/master/images/opt_lopp.png)
+![](https://github.com/imerilo1100/VRAK2016/blob/master/images/laadimis_info_lopp.png)
 
 Veebilehe 10 korra keskmine laadimisaeg peale muudatusi on 492,7 ms. Laadimisaeg paranes keskmiselt 77 ms.
