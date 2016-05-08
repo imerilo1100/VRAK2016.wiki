@@ -10,6 +10,8 @@ Analüüsi käigus välja tulnud probleemid, mis mõjutavad laadimisaegu:
 * Kokkupakkimise sisselülitamine
 * HTML-i faili väiksemaks tegemine
 
+Kasutades Google Chrome tööriistu lehe laadimisaja mõõtmiseks saime 10 korra keskmiseks 569,7 ms.
+
 ### Optimeerimisel kasutatavad lahendused
 
 ### Lahenduste kasutamise kirjeldus
