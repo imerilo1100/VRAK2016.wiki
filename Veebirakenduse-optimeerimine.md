@@ -3,6 +3,7 @@
 Veebilehe hindamiseks kasutame Google PageSpeed tööriista, mis analüüsib veebilehe laadimiskiirust, kasutajasõbralikkust ja annab soovitusi kuidas ja milliseid vigu parandada.
 
 ![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_algus.png)
+![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/laadimis_info.png)
 
 Kasutades Google Chrome tööriistu lehe laadimisaja mõõtmiseks saime 10 korra keskmiseks 569,7 ms.
 
