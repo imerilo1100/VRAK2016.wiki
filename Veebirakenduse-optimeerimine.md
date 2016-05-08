@@ -24,7 +24,7 @@ sellega kannatab ka koodist arusaamine ja muudab selle raskemini loetavaks.
 
 ### Näitajad peale optimeerimist
 
-![](https://github.com/imerilo1100/VRAK2016/blob/master/images/opt_lopp.png)
-![](https://github.com/imerilo1100/VRAK2016/blob/master/images/laadimis_info_lopp.png)
+![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/opt_lopp.png)
+![](https://github.com/andrepeedosaar/php-helloworld/blob/master/images/laadimis_info_lopp.png)
 
 Veebilehe 10 korra keskmine laadimisaeg peale muudatusi on 455 ms. Laadimisaeg paranes keskmiselt 114,7 ms.
